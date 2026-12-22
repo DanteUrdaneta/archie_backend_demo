@@ -1,0 +1,417 @@
+Exercise Name,Muscle Group,Workout Type,Equipment,Fitness Level,Modified for Injury
+Barbell Bench Press,Chest,Gym,Barbell,Intermediate,No
+Dumbbell Bench Press,Chest,Both,Dumbbells,Beginner,No
+Incline Barbell Bench Press,Chest,Gym,Barbell,Intermediate,No
+Incline Dumbbell Press,Chest,Both,Dumbbells,Intermediate,No
+Decline Barbell Bench Press,Chest,Gym,Barbell,Intermediate,No
+Decline Dumbbell Press,Chest,Both,Dumbbells,Intermediate,No
+Dumbbell Flyes,Chest,Both,Dumbbells,Beginner,No
+Incline Dumbbell Flyes,Chest,Both,Dumbbells,Beginner,No
+Cable Chest Fly,Chest,Gym,Machine,Intermediate,No
+Low Cable Chest Fly,Chest,Gym,Machine,Intermediate,No
+High Cable Chest Fly,Chest,Gym,Machine,Intermediate,No
+Pec Deck Machine Fly,Chest,Gym,Machine,Beginner,No
+Chest Press Machine,Chest,Gym,Machine,Beginner,Yes
+Push-Up,Chest,Home,No Equipment,Beginner,No
+Wide Push-Up,Chest,Home,No Equipment,Beginner,No
+Diamond Push-Up,Chest,Home,No Equipment,Intermediate,No
+Decline Push-Up,Chest,Home,No Equipment,Intermediate,No
+Incline Push-Up,Chest,Home,No Equipment,Beginner,Yes
+Plyometric Push-Up,Chest,Home,No Equipment,Advanced,No
+Archer Push-Up,Chest,Home,No Equipment,Advanced,No
+Chest Dip,Chest,Both,No Equipment,Intermediate,No
+Resistance Band Chest Press,Chest,Home,Resistance Bands,Beginner,Yes
+Resistance Band Chest Fly,Chest,Home,Resistance Bands,Beginner,Yes
+Landmine Press,Chest,Gym,Barbell,Intermediate,Yes
+Svend Press,Chest,Gym,Dumbbells,Beginner,No
+Single-Arm Dumbbell Bench Press,Chest,Both,Dumbbells,Intermediate,No
+Guillotine Press,Chest,Gym,Barbell,Advanced,No
+Push-Up with Feet Elevated,Chest,Home,No Equipment,Intermediate,No
+Close-Grip Bench Press,Chest,Gym,Barbell,Intermediate,No
+Hex Press,Chest,Both,Dumbbells,Intermediate,No
+Barbell Pull-Over,Chest,Gym,Barbell,Intermediate,No
+Dumbbell Pull-Over,Chest,Both,Dumbbells,Intermediate,No
+Cable Pull-Over,Chest,Gym,Machine,Intermediate,No
+Floor Press,Chest,Both,Dumbbells,Beginner,Yes
+Barbell Deadlift,Back,Gym,Barbell,Intermediate,No
+Romanian Deadlift,Back,Gym,Barbell,Intermediate,No
+Sumo Deadlift,Back,Gym,Barbell,Intermediate,No
+Trap Bar Deadlift,Back,Gym,Barbell,Intermediate,Yes
+Barbell Bent-Over Row,Back,Gym,Barbell,Intermediate,No
+Dumbbell Bent-Over Row,Back,Both,Dumbbells,Beginner,No
+Single-Arm Dumbbell Row,Back,Both,Dumbbells,Beginner,Yes
+T-Bar Row,Back,Gym,Barbell,Intermediate,No
+Seated Cable Row,Back,Gym,Machine,Beginner,Yes
+Wide-Grip Lat Pulldown,Back,Gym,Machine,Beginner,No
+Close-Grip Lat Pulldown,Back,Gym,Machine,Beginner,No
+Neutral-Grip Lat Pulldown,Back,Gym,Machine,Beginner,Yes
+Pull-Up,Back,Both,No Equipment,Intermediate,No
+Chin-Up,Back,Both,No Equipment,Intermediate,No
+Wide-Grip Pull-Up,Back,Both,No Equipment,Advanced,No
+Assisted Pull-Up Machine,Back,Gym,Machine,Beginner,Yes
+Inverted Row,Back,Both,No Equipment,Beginner,Yes
+Chest-Supported Dumbbell Row,Back,Both,Dumbbells,Beginner,Yes
+Cable Straight-Arm Pulldown,Back,Gym,Machine,Beginner,No
+Single-Arm Cable Row,Back,Gym,Machine,Intermediate,No
+Resistance Band Pull-Apart,Back,Home,Resistance Bands,Beginner,Yes
+Resistance Band Row,Back,Home,Resistance Bands,Beginner,Yes
+Face Pull,Back,Gym,Machine,Beginner,Yes
+Hyperextension,Back,Gym,Machine,Intermediate,No
+Superman Hold,Back,Home,No Equipment,Beginner,Yes
+Good Morning,Back,Gym,Barbell,Intermediate,No
+Rack Pull,Back,Gym,Barbell,Advanced,No
+Kroc Row,Back,Both,Dumbbells,Advanced,No
+Pendlay Row,Back,Gym,Barbell,Advanced,No
+Meadows Row,Back,Gym,Barbell,Advanced,No
+Machine Row,Back,Gym,Machine,Beginner,Yes
+Renegade Row,Back,Home,Dumbbells,Advanced,No
+Band-Assisted Pull-Up,Back,Both,Resistance Bands,Beginner,Yes
+Barbell Shoulder Press (Overhead Press),Shoulders,Gym,Barbell,Intermediate,No
+Seated Dumbbell Shoulder Press,Shoulders,Both,Dumbbells,Beginner,No
+Standing Dumbbell Shoulder Press,Shoulders,Both,Dumbbells,Intermediate,No
+Arnold Press,Shoulders,Both,Dumbbells,Intermediate,No
+Machine Shoulder Press,Shoulders,Gym,Machine,Beginner,Yes
+Dumbbell Lateral Raise,Shoulders,Both,Dumbbells,Beginner,No
+Cable Lateral Raise,Shoulders,Gym,Machine,Beginner,No
+Resistance Band Lateral Raise,Shoulders,Home,Resistance Bands,Beginner,Yes
+Dumbbell Front Raise,Shoulders,Both,Dumbbells,Beginner,No
+Cable Front Raise,Shoulders,Gym,Machine,Beginner,No
+Barbell Front Raise,Shoulders,Gym,Barbell,Intermediate,No
+Dumbbell Rear Delt Fly,Shoulders,Both,Dumbbells,Beginner,No
+Cable Rear Delt Fly,Shoulders,Gym,Machine,Beginner,No
+Pec Deck Rear Delt Fly,Shoulders,Gym,Machine,Beginner,Yes
+Upright Row (Barbell),Shoulders,Gym,Barbell,Intermediate,No
+Upright Row (Dumbbell),Shoulders,Both,Dumbbells,Intermediate,No
+Bradford Press,Shoulders,Gym,Barbell,Advanced,No
+Push Press,Shoulders,Gym,Barbell,Advanced,No
+Behind-the-Neck Press,Shoulders,Gym,Barbell,Advanced,No
+Landmine Lateral Raise,Shoulders,Gym,Barbell,Intermediate,Yes
+Band Pull-Apart,Shoulders,Home,Resistance Bands,Beginner,Yes
+Pike Push-Up,Shoulders,Home,No Equipment,Intermediate,No
+Handstand Push-Up,Shoulders,Home,No Equipment,Advanced,No
+Dumbbell Shrug,Shoulders,Both,Dumbbells,Beginner,No
+Barbell Shrug,Shoulders,Gym,Barbell,Beginner,No
+Cable Shrug,Shoulders,Gym,Machine,Beginner,No
+Lateral Raise Machine,Shoulders,Gym,Machine,Beginner,Yes
+Face Pull (Shoulder focus),Shoulders,Gym,Machine,Beginner,Yes
+W-Raise,Shoulders,Both,Dumbbells,Beginner,Yes
+Barbell Curl,Biceps,Gym,Barbell,Beginner,No
+Dumbbell Curl,Biceps,Both,Dumbbells,Beginner,No
+Hammer Curl,Biceps,Both,Dumbbells,Beginner,No
+Concentration Curl,Biceps,Both,Dumbbells,Beginner,No
+Incline Dumbbell Curl,Biceps,Both,Dumbbells,Intermediate,No
+Preacher Curl,Biceps,Gym,Barbell,Intermediate,No
+Preacher Curl (Dumbbell),Biceps,Gym,Dumbbells,Intermediate,No
+Cable Curl,Biceps,Gym,Machine,Beginner,No
+Cable Hammer Curl,Biceps,Gym,Machine,Beginner,No
+Resistance Band Curl,Biceps,Home,Resistance Bands,Beginner,Yes
+Chin-Up (Bicep focus),Biceps,Both,No Equipment,Intermediate,No
+EZ-Bar Curl,Biceps,Gym,Barbell,Beginner,Yes
+Reverse Curl,Biceps,Both,Barbell,Intermediate,No
+Cross-Body Hammer Curl,Biceps,Both,Dumbbells,Beginner,No
+Zottman Curl,Biceps,Both,Dumbbells,Intermediate,No
+21s Curl,Biceps,Both,Dumbbells,Intermediate,No
+Spider Curl,Biceps,Both,Dumbbells,Intermediate,No
+High Cable Curl,Biceps,Gym,Machine,Intermediate,No
+Low Cable Curl,Biceps,Gym,Machine,Beginner,No
+Drag Curl,Biceps,Both,Barbell,Intermediate,No
+Barbell Tricep Extension (Skullcrusher),Triceps,Gym,Barbell,Intermediate,No
+Dumbbell Skullcrusher,Triceps,Both,Dumbbells,Intermediate,No
+EZ-Bar Skullcrusher,Triceps,Gym,Barbell,Intermediate,Yes
+Overhead Dumbbell Tricep Extension,Triceps,Both,Dumbbells,Beginner,No
+Overhead Barbell Tricep Extension,Triceps,Gym,Barbell,Intermediate,No
+Overhead Cable Tricep Extension,Triceps,Gym,Machine,Beginner,No
+Cable Tricep Pushdown (Rope),Triceps,Gym,Machine,Beginner,No
+Cable Tricep Pushdown (Bar),Triceps,Gym,Machine,Beginner,No
+Tricep Dip (Bench),Triceps,Home,No Equipment,Beginner,No
+Tricep Dip (Parallel Bars),Triceps,Both,No Equipment,Intermediate,No
+Close-Grip Bench Press (Tricep focus),Triceps,Gym,Barbell,Intermediate,No
+Diamond Push-Up (Tricep focus),Triceps,Home,No Equipment,Intermediate,No
+Single-Arm Overhead Dumbbell Extension,Triceps,Both,Dumbbells,Beginner,No
+Resistance Band Tricep Pushdown,Triceps,Home,Resistance Bands,Beginner,Yes
+Tricep Kickback,Triceps,Both,Dumbbells,Beginner,No
+Cable Overhead Tricep Extension (Single Arm),Triceps,Gym,Machine,Intermediate,No
+JM Press,Triceps,Gym,Barbell,Advanced,No
+Tate Press,Triceps,Both,Dumbbells,Intermediate,No
+Floor Press (Tricep focus),Triceps,Both,Dumbbells,Intermediate,Yes
+Band Tricep Extension,Triceps,Home,Resistance Bands,Beginner,Yes
+Wrist Curl (Barbell),Forearms,Gym,Barbell,Beginner,No
+Wrist Curl (Dumbbell),Forearms,Both,Dumbbells,Beginner,No
+Reverse Wrist Curl,Forearms,Both,Dumbbells,Beginner,No
+Farmer's Carry,Forearms,Both,Dumbbells,Beginner,No
+Barbell Farmer's Carry,Forearms,Gym,Barbell,Intermediate,No
+Dead Hang,Forearms,Both,No Equipment,Beginner,Yes
+Towel Pull-Up,Forearms,Both,No Equipment,Advanced,No
+Plate Pinch,Forearms,Gym,No Equipment,Intermediate,No
+Wrist Roller,Forearms,Gym,No Equipment,Beginner,No
+Reverse Curl (Forearm focus),Forearms,Both,Barbell,Intermediate,No
+Hammer Curl (Forearm focus),Forearms,Both,Dumbbells,Beginner,No
+Resistance Band Wrist Curl,Forearms,Home,Resistance Bands,Beginner,Yes
+Grip Squeeze (Stress Ball),Forearms,Home,No Equipment,Beginner,Yes
+Rice Bucket Training,Forearms,Home,No Equipment,Intermediate,Yes
+Finger Extension with Band,Forearms,Home,Resistance Bands,Beginner,Yes
+Back Squat,Legs,Gym,Barbell,Intermediate,No
+Front Squat,Legs,Gym,Barbell,Advanced,No
+Goblet Squat,Legs,Both,Dumbbells,Beginner,Yes
+Dumbbell Squat,Legs,Both,Dumbbells,Beginner,Yes
+Leg Press,Legs,Gym,Machine,Beginner,Yes
+Hack Squat,Legs,Gym,Machine,Intermediate,No
+Smith Machine Squat,Legs,Gym,Machine,Beginner,Yes
+Bulgarian Split Squat,Legs,Both,Dumbbells,Intermediate,No
+Barbell Split Squat,Legs,Gym,Barbell,Intermediate,No
+Lunges (Dumbbell),Legs,Both,Dumbbells,Beginner,No
+Lunges (Barbell),Legs,Gym,Barbell,Intermediate,No
+Walking Lunges,Legs,Both,Dumbbells,Beginner,No
+Reverse Lunge,Legs,Both,Dumbbells,Beginner,Yes
+Lateral Lunge,Legs,Both,Dumbbells,Intermediate,No
+Step-Up (Dumbbell),Legs,Both,Dumbbells,Beginner,Yes
+Step-Up (Barbell),Legs,Gym,Barbell,Intermediate,No
+Leg Extension Machine,Legs,Gym,Machine,Beginner,Yes
+Wall Sit,Legs,Home,No Equipment,Beginner,Yes
+Pistol Squat,Legs,Home,No Equipment,Advanced,No
+Sissy Squat,Legs,Home,No Equipment,Advanced,No
+Resistance Band Squat,Legs,Home,Resistance Bands,Beginner,Yes
+Bodyweight Squat,Legs,Home,No Equipment,Beginner,Yes
+Jump Squat,Legs,Home,No Equipment,Intermediate,No
+Narrow Stance Squat,Legs,Both,Barbell,Intermediate,No
+Zercher Squat,Legs,Gym,Barbell,Advanced,No
+Paused Squat,Legs,Gym,Barbell,Advanced,No
+Box Squat,Legs,Gym,Barbell,Intermediate,Yes
+Sumo Squat,Legs,Both,Dumbbells,Beginner,Yes
+Leg Curl (Machine),Hamstrings,Gym,Machine,Beginner,Yes
+Lying Leg Curl,Hamstrings,Gym,Machine,Beginner,Yes
+Seated Leg Curl,Hamstrings,Gym,Machine,Beginner,Yes
+Stiff-Leg Deadlift,Hamstrings,Gym,Barbell,Intermediate,No
+Romanian Deadlift (Hamstring focus),Hamstrings,Gym,Barbell,Intermediate,No
+Dumbbell Romanian Deadlift,Hamstrings,Both,Dumbbells,Beginner,No
+Single-Leg Romanian Deadlift,Hamstrings,Both,Dumbbells,Intermediate,No
+Nordic Hamstring Curl,Hamstrings,Both,No Equipment,Advanced,No
+Swiss Ball Hamstring Curl,Hamstrings,Home,No Equipment,Intermediate,No
+Glute Bridge (Hamstring focus),Hamstrings,Home,No Equipment,Beginner,Yes
+Hip Hinge (Bodyweight),Hamstrings,Home,No Equipment,Beginner,Yes
+Resistance Band Leg Curl,Hamstrings,Home,Resistance Bands,Beginner,Yes
+Cable Pull-Through (Hamstring focus),Hamstrings,Gym,Machine,Beginner,Yes
+Good Morning (Hamstring focus),Hamstrings,Gym,Barbell,Intermediate,No
+Deadlift (Hamstring focus),Hamstrings,Gym,Barbell,Intermediate,No
+Glute Bridge,Glutes,Home,No Equipment,Beginner,Yes
+Hip Thrust (Barbell),Glutes,Gym,Barbell,Intermediate,No
+Hip Thrust (Dumbbell),Glutes,Both,Dumbbells,Beginner,No
+Single-Leg Hip Thrust,Glutes,Home,No Equipment,Intermediate,Yes
+Cable Kickback,Glutes,Gym,Machine,Beginner,Yes
+Donkey Kick,Glutes,Home,No Equipment,Beginner,Yes
+Fire Hydrant,Glutes,Home,No Equipment,Beginner,Yes
+Resistance Band Kickback,Glutes,Home,Resistance Bands,Beginner,Yes
+Resistance Band Lateral Walk,Glutes,Home,Resistance Bands,Beginner,Yes
+Sumo Deadlift (Glute focus),Glutes,Gym,Barbell,Intermediate,No
+Romanian Deadlift (Glute focus),Glutes,Gym,Barbell,Intermediate,No
+Step-Up (Glute focus),Glutes,Both,Dumbbells,Beginner,Yes
+Bulgarian Split Squat (Glute focus),Glutes,Both,Dumbbells,Intermediate,No
+Frog Pump,Glutes,Home,No Equipment,Beginner,Yes
+Curtsy Lunge,Glutes,Both,Dumbbells,Intermediate,No
+Cable Hip Abduction,Glutes,Gym,Machine,Beginner,Yes
+Hip Abduction Machine,Glutes,Gym,Machine,Beginner,Yes
+Resistance Band Hip Thrust,Glutes,Home,Resistance Bands,Intermediate,Yes
+Weighted Glute Bridge,Glutes,Home,Dumbbells,Intermediate,No
+Kneeling Squat,Glutes,Home,No Equipment,Beginner,Yes
+45-Degree Hyperextension (Glute focus),Glutes,Gym,No Equipment,Intermediate,No
+Reverse Hyperextension,Glutes,Gym,Machine,Intermediate,Yes
+Calf Raise (Standing Barbell),Calves,Gym,Barbell,Beginner,No
+Calf Raise (Standing Dumbbell),Calves,Both,Dumbbells,Beginner,No
+Calf Raise (Machine),Calves,Gym,Machine,Beginner,Yes
+Seated Calf Raise,Calves,Gym,Machine,Beginner,Yes
+Leg Press Calf Raise,Calves,Gym,Machine,Beginner,Yes
+Single-Leg Calf Raise,Calves,Both,No Equipment,Intermediate,No
+Donkey Calf Raise,Calves,Gym,No Equipment,Intermediate,No
+Bodyweight Calf Raise,Calves,Home,No Equipment,Beginner,Yes
+Resistance Band Calf Raise,Calves,Home,Resistance Bands,Beginner,Yes
+Jump Rope Calf Raise,Calves,Home,No Equipment,Intermediate,No
+Elevated Calf Raise,Calves,Home,No Equipment,Beginner,No
+Smith Machine Calf Raise,Calves,Gym,Machine,Beginner,Yes
+Tibialis Raise,Calves,Home,No Equipment,Beginner,Yes
+Plank,Core,Home,No Equipment,Beginner,Yes
+Side Plank,Core,Home,No Equipment,Beginner,Yes
+Plank with Shoulder Tap,Core,Home,No Equipment,Intermediate,No
+RKC Plank,Core,Home,No Equipment,Intermediate,No
+Dead Bug,Core,Home,No Equipment,Beginner,Yes
+Bird Dog,Core,Home,No Equipment,Beginner,Yes
+Hollow Body Hold,Core,Home,No Equipment,Intermediate,No
+V-Up,Core,Home,No Equipment,Intermediate,No
+Bicycle Crunch,Core,Home,No Equipment,Beginner,No
+Crunch,Core,Home,No Equipment,Beginner,Yes
+Reverse Crunch,Core,Home,No Equipment,Beginner,Yes
+Leg Raise (Lying),Core,Home,No Equipment,Intermediate,No
+Hanging Leg Raise,Core,Both,No Equipment,Intermediate,No
+Hanging Knee Raise,Core,Both,No Equipment,Beginner,Yes
+Ab Wheel Rollout,Core,Both,No Equipment,Advanced,No
+Cable Crunch,Core,Gym,Machine,Intermediate,No
+Decline Crunch,Core,Gym,No Equipment,Intermediate,No
+Machine Crunch,Core,Gym,Machine,Beginner,Yes
+Russian Twist,Core,Home,No Equipment,Intermediate,No
+Weighted Russian Twist,Core,Home,Dumbbells,Intermediate,No
+Mountain Climber,Core,Home,No Equipment,Intermediate,No
+Flutter Kick,Core,Home,No Equipment,Intermediate,No
+Scissor Kick,Core,Home,No Equipment,Intermediate,No
+Pallof Press,Core,Gym,Machine,Beginner,Yes
+Pallof Press (Band),Core,Home,Resistance Bands,Beginner,Yes
+Dragon Flag,Core,Home,No Equipment,Advanced,No
+L-Sit,Core,Both,No Equipment,Advanced,No
+Windshield Wiper,Core,Both,No Equipment,Advanced,No
+Toe Touch Crunch,Core,Home,No Equipment,Beginner,No
+Stability Ball Crunch,Core,Gym,No Equipment,Beginner,Yes
+Stability Ball Pike,Core,Gym,No Equipment,Advanced,No
+Plank Hip Dip,Core,Home,No Equipment,Intermediate,No
+Side Plank with Hip Dip,Core,Home,No Equipment,Intermediate,Yes
+Turkish Get-Up,Full Body,Both,Dumbbells,Advanced,Yes
+Barbell Clean,Full Body,Gym,Barbell,Advanced,No
+Power Clean,Full Body,Gym,Barbell,Advanced,No
+Barbell Snatch,Full Body,Gym,Barbell,Advanced,No
+Kettlebell Swing (simulated with dumbbell),Full Body,Both,Dumbbells,Intermediate,No
+Dumbbell Thruster,Full Body,Both,Dumbbells,Intermediate,No
+Barbell Thruster,Full Body,Gym,Barbell,Advanced,No
+Man Maker,Full Body,Both,Dumbbells,Advanced,No
+Burpee,Full Body,Home,No Equipment,Intermediate,No
+Burpee with Push-Up,Full Body,Home,No Equipment,Advanced,No
+Bear Crawl,Full Body,Home,No Equipment,Beginner,Yes
+Inchworm,Full Body,Home,No Equipment,Beginner,Yes
+Devil's Press,Full Body,Both,Dumbbells,Advanced,No
+Sandbag Carry,Full Body,Both,No Equipment,Intermediate,Yes
+Farmers Walk (Dumbbell),Full Body,Both,Dumbbells,Beginner,No
+Suitcase Carry,Full Body,Both,Dumbbells,Beginner,Yes
+Resistance Band Total Body Circuit,Full Body,Home,Resistance Bands,Beginner,Yes
+Deadlift to Press,Full Body,Both,Dumbbells,Intermediate,No
+Clean and Press,Full Body,Gym,Barbell,Advanced,No
+Squat to Press,Full Body,Both,Dumbbells,Intermediate,No
+Lunge to Curl,Full Body,Both,Dumbbells,Intermediate,No
+High Pull (Barbell),Full Body,Gym,Barbell,Advanced,No
+High Pull (Dumbbell),Full Body,Both,Dumbbells,Intermediate,No
+Jumping Jacks (weighted),Full Body,Home,Dumbbells,Beginner,Yes
+Step-Up to Press,Full Body,Both,Dumbbells,Intermediate,Yes
+Cable Woodchop,Full Body,Gym,Machine,Intermediate,No
+Resistance Band Woodchop,Full Body,Home,Resistance Bands,Intermediate,No
+Landmine Thruster,Full Body,Gym,Barbell,Advanced,No
+Dumbbell Complex,Full Body,Both,Dumbbells,Advanced,No
+Trap Bar Farmer's Walk,Full Body,Gym,Barbell,Beginner,No
+Overhead Carry,Full Body,Both,Dumbbells,Intermediate,Yes
+Incline Push-Up to Row,Full Body,Home,No Equipment,Intermediate,Yes
+Sprawl,Full Body,Home,No Equipment,Intermediate,No
+Rotational Dumbbell Press,Full Body,Both,Dumbbells,Intermediate,No
+Dumbbell Swing,Full Body,Both,Dumbbells,Intermediate,No
+Snatch Grip Deadlift,Full Body,Gym,Barbell,Advanced,No
+Cable Pull-Through,Glutes,Gym,Machine,Beginner,Yes
+Pendulum Squat,Legs,Gym,Machine,Intermediate,No
+Heel-Elevated Goblet Squat,Legs,Both,Dumbbells,Intermediate,Yes
+Single-Leg Press,Legs,Gym,Machine,Intermediate,Yes
+Dumbbell Stiff-Leg Deadlift,Hamstrings,Both,Dumbbells,Beginner,No
+Hip Abduction (Lying Band),Glutes,Home,Resistance Bands,Beginner,Yes
+Clamshell,Glutes,Home,Resistance Bands,Beginner,Yes
+Banded Glute Bridge,Glutes,Home,Resistance Bands,Beginner,Yes
+Side-Lying Hip Abduction,Glutes,Home,No Equipment,Beginner,Yes
+Glute Kickback Machine,Glutes,Gym,Machine,Beginner,Yes
+Cable Hip Extension,Glutes,Gym,Machine,Beginner,Yes
+Sumo Squat Pulse,Glutes,Home,No Equipment,Beginner,Yes
+Barbell Hip Thrust on Bench,Glutes,Gym,Barbell,Intermediate,No
+Lying Hamstring Stretch (Active),Hamstrings,Home,No Equipment,Beginner,Yes
+Standing Hamstring Curl (Band),Hamstrings,Home,Resistance Bands,Beginner,Yes
+Stability Ball Leg Curl,Hamstrings,Home,No Equipment,Intermediate,No
+Cable Romanian Deadlift,Hamstrings,Gym,Machine,Intermediate,No
+Dumbbell Lateral Raise (Seated),Shoulders,Both,Dumbbells,Beginner,Yes
+Cable Upright Row,Shoulders,Gym,Machine,Intermediate,No
+Resistance Band Overhead Press,Shoulders,Home,Resistance Bands,Beginner,Yes
+Prone Y Raise,Shoulders,Home,No Equipment,Beginner,Yes
+Prone T Raise,Shoulders,Home,No Equipment,Beginner,Yes
+Prone W Raise,Shoulders,Home,No Equipment,Beginner,Yes
+Plate Lateral Raise,Shoulders,Gym,No Equipment,Beginner,No
+Incline Lateral Raise,Shoulders,Both,Dumbbells,Intermediate,No
+Barbell Rear Delt Row,Shoulders,Gym,Barbell,Intermediate,No
+Reverse Pec Deck,Shoulders,Gym,Machine,Beginner,Yes
+Neutral-Grip Overhead Press,Shoulders,Both,Dumbbells,Beginner,Yes
+Hammer Strength Shoulder Press,Shoulders,Gym,Machine,Beginner,Yes
+Dumbbell Scott Curl,Biceps,Both,Dumbbells,Intermediate,No
+Cable Rope Hammer Curl,Biceps,Gym,Machine,Intermediate,No
+Resistance Band Hammer Curl,Biceps,Home,Resistance Bands,Beginner,Yes
+Behind-the-Back Cable Curl,Biceps,Gym,Machine,Intermediate,No
+Wall Curl,Biceps,Home,No Equipment,Beginner,Yes
+Prone Incline Curl,Biceps,Both,Dumbbells,Intermediate,No
+Barbell Reverse Curl (Forearm/Brachialis),Biceps,Gym,Barbell,Intermediate,No
+Single-Arm Cable Overhead Curl,Biceps,Gym,Machine,Intermediate,No
+Band Bicep Curl (Door Anchor),Biceps,Home,Resistance Bands,Beginner,Yes
+Overhead Tricep Extension (Band),Triceps,Home,Resistance Bands,Beginner,Yes
+Tricep Dip Between Chairs,Triceps,Home,No Equipment,Beginner,No
+Resistance Band Tricep Kickback,Triceps,Home,Resistance Bands,Beginner,Yes
+Close-Grip Push-Up,Triceps,Home,No Equipment,Intermediate,No
+Bodyweight Skull Crusher,Triceps,Home,No Equipment,Intermediate,No
+Decline Dumbbell Tricep Extension,Triceps,Both,Dumbbells,Intermediate,No
+Cable Tricep Extension (Single Arm Bar),Triceps,Gym,Machine,Intermediate,No
+Dumbbell Wrist Pronation/Supination,Forearms,Both,Dumbbells,Beginner,Yes
+Behind-the-Back Barbell Wrist Curl,Forearms,Gym,Barbell,Intermediate,No
+Cable Wrist Curl,Forearms,Gym,Machine,Beginner,Yes
+Hex Dumbbell Hold,Forearms,Both,Dumbbells,Intermediate,No
+Towel Grip Row,Forearms,Both,No Equipment,Advanced,No
+Single-Leg Calf Raise (Weighted),Calves,Both,Dumbbells,Intermediate,No
+Calf Stretch with Resistance Band,Calves,Home,Resistance Bands,Beginner,Yes
+Alternating Calf Raise,Calves,Home,No Equipment,Beginner,Yes
+Incline Calf Raise,Calves,Gym,Machine,Intermediate,No
+Toes-Up Calf Raise,Calves,Home,No Equipment,Beginner,Yes
+Paloff Press with Rotation,Core,Gym,Machine,Intermediate,Yes
+Ab Wheel Rollout (Kneeling),Core,Home,No Equipment,Intermediate,Yes
+Cable Oblique Crunch,Core,Gym,Machine,Intermediate,No
+Dumbbell Side Bend,Core,Both,Dumbbells,Beginner,No
+Landmine Rotation,Core,Gym,Barbell,Intermediate,No
+Half-Kneeling Cable Chop,Core,Gym,Machine,Intermediate,Yes
+Plank to Down Dog,Core,Home,No Equipment,Beginner,Yes
+Copenhagen Plank,Core,Home,No Equipment,Advanced,No
+Suitcase Deadlift,Core,Both,Dumbbells,Intermediate,Yes
+Lateral Band Walk,Legs,Home,Resistance Bands,Beginner,Yes
+Box Jump,Legs,Both,No Equipment,Intermediate,No
+Broad Jump,Legs,Home,No Equipment,Intermediate,No
+Split Jump,Legs,Home,No Equipment,Intermediate,No
+Rear Foot Elevated Split Squat,Legs,Both,Dumbbells,Intermediate,No
+Barbell Lunge,Legs,Gym,Barbell,Intermediate,No
+Dumbbell Box Step-Down,Legs,Both,Dumbbells,Intermediate,Yes
+Landmine Squat,Legs,Gym,Barbell,Beginner,Yes
+Cable Squat,Legs,Gym,Machine,Beginner,Yes
+Cyclist Squat,Legs,Both,Dumbbells,Intermediate,No
+Terminal Knee Extension (Band),Legs,Home,Resistance Bands,Beginner,Yes
+Assisted Single-Leg Squat,Legs,Home,No Equipment,Intermediate,Yes
+Single-Leg Leg Press,Legs,Gym,Machine,Intermediate,Yes
+Hip Thrust (Resistance Band),Glutes,Home,Resistance Bands,Beginner,Yes
+Pull-Through (Dumbbell),Glutes,Both,Dumbbells,Intermediate,No
+Deep Squat Hold,Legs,Home,No Equipment,Beginner,Yes
+Kang Squat,Legs,Gym,Barbell,Advanced,No
+Hatfield Squat,Legs,Gym,Barbell,Advanced,No
+Trap Bar Romanian Deadlift,Hamstrings,Gym,Barbell,Intermediate,Yes
+Treadmill Running,Cardio,Gym,Machine,Beginner,Yes
+Incline Treadmill Walk,Cardio,Gym,Machine,Beginner,Yes
+Treadmill HIIT Intervals,Cardio,Gym,Machine,Intermediate,No
+Outdoor Running,Cardio,Home,No Equipment,Beginner,No
+Stair Running,Cardio,Both,No Equipment,Intermediate,No
+Stationary Bike (Steady State),Cardio,Gym,Machine,Beginner,Yes
+Stationary Bike (Sprint Intervals),Cardio,Gym,Machine,Advanced,Yes
+Outdoor Cycling,Cardio,Home,No Equipment,Beginner,No
+Elliptical Trainer,Cardio,Gym,Machine,Beginner,Yes
+Rowing Machine (Steady State),Cardio,Gym,Machine,Intermediate,Yes
+Rowing Machine (Intervals),Cardio,Gym,Machine,Advanced,Yes
+Stair Climber Machine,Cardio,Gym,Machine,Intermediate,Yes
+Assault Bike,Cardio,Gym,Machine,Advanced,No
+Weighted Sled Push,Cardio,Gym,Machine,Intermediate,Yes
+Jump Rope (Single Unders),Cardio,Both,No Equipment,Beginner,No
+Jump Rope (Double Unders),Cardio,Both,No Equipment,Advanced,No
+Jump Rope (Alternating Feet),Cardio,Both,No Equipment,Intermediate,No
+High Knees,Cardio,Home,No Equipment,Beginner,Yes
+Butt Kicks,Cardio,Home,No Equipment,Beginner,Yes
+Jumping Jacks,Cardio,Home,No Equipment,Beginner,Yes
+Lateral Skaters,Cardio,Home,No Equipment,Intermediate,No
+Shadow Boxing,Cardio,Home,No Equipment,Beginner,Yes
+Heavy Bag Boxing,Cardio,Gym,No Equipment,Intermediate,Yes
+Speed Bag Training,Cardio,Gym,No Equipment,Intermediate,No
+Kickboxing Cardio,Cardio,Both,No Equipment,Intermediate,Yes
+Dance Cardio,Cardio,Home,No Equipment,Beginner,Yes
+Step Aerobics,Cardio,Both,No Equipment,Beginner,Yes
+Battle Rope Waves,Cardio,Gym,No Equipment,Intermediate,Yes
+Battle Rope Slams,Cardio,Gym,No Equipment,Intermediate,No
+Battle Rope Alternating Waves,Cardio,Gym,No Equipment,Intermediate,Yes
+Sled Push,Cardio,Gym,No Equipment,Advanced,No
+Sled Pull,Cardio,Gym,No Equipment,Advanced,No
+Agility Ladder Drills,Cardio,Both,No Equipment,Intermediate,No
+Cone Shuttle Drills,Cardio,Both,No Equipment,Intermediate,No
+Swimming Laps,Cardio,Gym,No Equipment,Beginner,Yes

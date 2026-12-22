@@ -1,0 +1,12 @@
+fastapi[standard]
+uvicorn[standard]
+pydantic[email]
+pydantic-settings
+pydantic-ai
+supabase
+PyJWT[crypto]
+asyncpg
+python-multipart
+httpx
+openai
+stripe
